@@ -13,7 +13,7 @@
 3. choose the framework/build directory as binary location
 4. click on "Configure" and select the correct Visual Studio version"
 5. click on "Generate"
-6. in the framework/build directory open the "SolarSystem.sln" file with Visual Studio
+6. in the framework/build directory open the "OpenGL_Framework.sln" file with Visual Studio
 7. set the "SolarSystem" project as StartUp project
 
 
@@ -24,7 +24,7 @@
 3. choose the framework/build directory as binary location
 4. click on "Configure" and select the correct Visual Studio version"
 5. click on "Generate"
-6. in the framework/build directory open the "SolarSystem.xcode" file with XCode
+6. in the framework/build directory open the "OpenGL_Framework.xcode" file with XCode
 7. select the SolarSystem project in the bar right of the stop and play symbols
 8. the resource folder must be placed in the build folder or the build directories change
 
