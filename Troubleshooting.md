@@ -1,6 +1,7 @@
-## Application throws runtime_error -> OpenGL function call was unsuccessful,
-function, error and arguments are displayed
+## Application throws runtime_error -> OpenGL function call was unsuccessfulfunction
+ error and arguments are displayed
 - find function entry in the [OpenGL reference](https://www.opengl.org/sdk/docs/man/) and check reasons for error
+
 application is stopped
 - backtrace crash point with gdb: enter “gdb application name”, then run by entering “r”
 - when crashed, enter “bt” to backtrace exception, find mentioned function name and corresponding source file and line
@@ -11,8 +12,7 @@ sourcefile, line and error are displayed
 - when loading failed during runtime, no exception is thrown, shader can be reloaded with _R_ after problem was fixed
 
 ## Application crashes with segmentation fault
-- backtrace crash point with gdb: enter “gdb application name”, then run by entering “r”
-- when crashed, enter “bt” to backtrace
+backtrace should be checked for gl* calls
 - if glDraw* is part of backtrace, check Vertex Buffer, Index Buffer, and VertexArray bindings for 
 - if other gl* command is part of backtrace, checkbindings used in this function
 - if no gl command is part of backtrace, mistake lies somewhere else
